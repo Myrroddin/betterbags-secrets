@@ -1,6 +1,5 @@
 {
   "$schema": "https://raw.githubusercontent.com/TradeSkillMaster/wowlua-ls/main/editors/vscode/wowluarc.schema.json",
   "addonRoot": true,
-  "flavors": ["retail"],
-  "library": ["C:/World of Warcraft/_retail_/Interface/AddOns/BetterBags"]
+  "flavors": ["retail"]
 }
